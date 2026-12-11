@@ -1,0 +1,15 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated local ChromaDB index (rebuild via: python ingest.py)
+chroma_db/
+
+# Secrets / local environment
+.env
+.env.*
+
+# Frontend dependencies & build output
+chat-ui/node_modules/
+chat-ui/dist/

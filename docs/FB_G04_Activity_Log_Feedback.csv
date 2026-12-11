@@ -1,0 +1,23 @@
+date,testing_group,project_tested,activity,result,link_or_notes
+2026-11-03,G02,G04,4,Success,https://github.com/millerdevera6-glitch/park-it-database.git
+2026-11-04,G02,G04,5,Success,https://github.com/millerdevera6-glitch/park-it-database.git
+2026-11-05,G08,G04,3,Some issues,https://github.com/EclipseChan/bwisIT-Solutions---Campus-Canteen-Pre-Order-and-Queue-Management-System/tree/main/other_group_tests
+2026-11-05,G08,G04,4,Some issues,https://github.com/EclipseChan/bwisIT-Solutions---Campus-Canteen-Pre-Order-and-Queue-Management-System/tree/main/other_group_tests
+2026-11-05,G08,G04,5,Success,https://github.com/EclipseChan/bwisIT-Solutions---Campus-Canteen-Pre-Order-and-Queue-Management-System/tree/main/other_group_tests
+2026-11-05,G08,G04,6,Success,https://github.com/EclipseChan/bwisIT-Solutions---Campus-Canteen-Pre-Order-and-Queue-Management-System/tree/main/other_group_tests
+2026-11-06,G11,G04,3,Success,https://github.com/karlrobertc-art/BoardTrack.git
+2026-11-05,G03,G04,4,Success,https://github.com/swvenz/Project-OJT-RMA-System/tree/ACT-4/db-access-control
+2026-11-06,G05,G04,3,Some issues,G04 Activity 3 test report (https://github.com/grp05-dba/grp05_lostandfound/blob/main/group-test-results/activity-3/grp04-brewpos/testing-output.md)
+2026-11-06,G02,G04,6,Success,https://github.com/millerdevera6-glitch/park-it-database.git
+2026-11-06,G10,G04,3,Some issues,https://github.com/kathlenmaecallos11-arch/Restaurant-Online-Ordering-Table-Reservation-System/blob/f23130d47d1d7d097e15704a3775b5f467603af6/group%20testing%20report/group%20Testing/Activity-3/g4/testing-output.md
+2026-11-06,G10,G04,4,Some issues,https://github.com/kathlenmaecallos11-arch/Restaurant-Online-Ordering-Table-Reservation-System/blob/835f31440555af5cd3614a032e54f584cdfc7f2a/group%20testing%20report/group%20Testing/Activity-4/g4/testing-output.md
+2026-11-06,G10,G04,5,Success,https://github.com/kathlenmaecallos11-arch/Restaurant-Online-Ordering-Table-Reservation-System/blob/c6fcf0eae12c1ca533dbbeacb48c57dc6cd7f7e6/group%20testing%20report/group%20Testing/Activity-5/g4/testing-output.md
+2026-11-06,G10,G04,6,Failed,https://github.com/kathlenmaecallos11-arch/Restaurant-Online-Ordering-Table-Reservation-System/blob/7f7a2c738ff0b015162683637e4cf31949968936/group%20testing%20report/group%20Testing/Activity-6/g4/testing-output.md
+2026-11-06,G04,G04,3,Success,https://github.com/Nycri/brewpos/blob/main/brewpos_activity3.pdf
+2026-11-06,G05,G04,4,Some issues,https://github.com/grp05-dba/grp05_lostandfound/tree/main/group-test-results/activity-4/grp04-brewpos
+2026-11-06,G05,G04,5,Failed,https://github.com/grp05-dba/grp05_lostandfound/tree/main/group-test-results/activity-5/grp04-brewpos
+2026-11-06,G05,G04,6,Some issues,https://github.com/grp05-dba/grp05_lostandfound/tree/main/group-test-results/activity-6/grp04-brewpos
+2026-11-06,G12,G4,4,Success,https://github.com/helixfrancisco92-eng/Baranggay-Application/tree/main/ACT%204/G04_BrewPOS
+2026-11-07,G6,G4,3,,
+2026-11-07,G12,G4,6,Success,https://github.com/helixfrancisco92-eng/Baranggay-Application/tree/Activity-6/G4_BrewPOS
+2026-11-07,G12,G4,5,Success,https://github.com/helixfrancisco92-eng/Baranggay-Application/tree/Activity-5/G04_BrewPOS
